@@ -7,10 +7,10 @@ Five words are enough to work on GitHub. You already know the ideas behind them 
 
 | Word | Think of it as | Here |
 |---|---|---|
-| **Repository** (repo) | A shared project folder that remembers every version of every file | This page lives in [one](https://github.com/industrial-mathematics-group/aisignoff-workshop) |
-| **Commit** | One saved version, with a short note of what changed and who changed it | [The history of this repository](https://github.com/industrial-mathematics-group/aisignoff-workshop/commits/main) |
+| **Repository** (repo) | A shared project folder that remembers every version of every file | This page lives in [one](https://github.com/industrial-math/aisignoff-workshop) |
+| **Commit** | One saved version, with a short note of what changed and who changed it | [The history of this repository](https://github.com/industrial-math/aisignoff-workshop/commits/main) |
 | **Branch** | Your own copy of the folder to work in, without disturbing anyone | `main` is the official version |
-| **Pull request** (PR) | "Please take my changes into `main`": the change, a discussion, and automatic checks | [A merged one](https://github.com/industrial-mathematics-group/aisignoff-playground/pull/14) |
+| **Pull request** (PR) | "Please take my changes into `main`": the change, a discussion, and automatic checks | [A merged one](https://github.com/industrial-math/aisignoff-playground/pull/14) |
 | **Merge** | The changes go into `main`; the pull request is closed | The green button |
 
 Two more you'll meet: an **issue** is a note or a request ("this figure is wrong", "please record …"), and a

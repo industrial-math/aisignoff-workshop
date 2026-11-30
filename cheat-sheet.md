@@ -93,6 +93,6 @@ changes · page not reloaded.
 One change per pull request · never put unpublished data, personal data or passwords into a public
 repository or an AI tool · when unsure, declare more AI generation and less review rather than the other way round, and say why in the description.
 
-[AI policy (full definitions)](https://github.com/industrial-mathematics-group/.github/blob/main/.github/CONTRIBUTING.md#ai-assisted-contributions) ·
-[aisignoff](https://github.com/industrial-mathematics-group/aisignoff) ·
+[AI policy (full definitions)](https://github.com/industrial-math/.github/blob/main/.github/CONTRIBUTING.md#ai-assisted-contributions) ·
+[aisignoff](https://github.com/industrial-math/aisignoff) ·
 Optional app for working with folders on your computer: [GitHub Desktop](https://desktop.github.com/)

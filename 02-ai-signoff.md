@@ -43,7 +43,7 @@ Every change answers three questions. The answer reads like **G2 · H1 · A0**.
 
 The example project you'll use today has exactly these: see
 [sample-project/HOW-THIS-WAS-MADE.md](sample-project/HOW-THIS-WAS-MADE.md). The
-[full definitions](https://github.com/industrial-mathematics-group/.github/blob/main/.github/CONTRIBUTING.md#ai-assisted-contributions)
+[full definitions](https://github.com/industrial-math/.github/blob/main/.github/CONTRIBUTING.md#ai-assisted-contributions)
 have a column for code and one for research and writing.
 
 ### A fourth column: what the last review found

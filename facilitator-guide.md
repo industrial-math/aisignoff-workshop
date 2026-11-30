@@ -17,7 +17,7 @@ steps on this repository on the projector. Then IMGAgent, the documentation site
 - [ ] Ask who brings their own repository, and look at those beforehand: existing workflows, a PR template
       or `.github/ISSUE_TEMPLATE/` of their own (then the signoff issue form must be copied in, see the
       maintainer cheat sheet §7), private (no Pages or Zenodo, and on GitHub Free no ruleset in part 3 E), or already a `SIGNOFF.toml`.
-- [ ] Invite everyone to **industrial-mathematics-group** as members.
+- [ ] Invite everyone to **industrial-math** as members.
 
 ### Organisation settings (admin)
 
@@ -34,7 +34,7 @@ steps on this repository on the projector. Then IMGAgent, the documentation site
 ### aisignoff and IMGAgent (by Thursday)
 
 - [ ] The workshop follows **aisignoff 0.24.0**, the organisation's version since 26 November 2026
-      (`ORG_VERSION` in `actions/setup-aisignoff/action.yml` of `industrial-mathematics-group/.github`). Nothing
+      (`ORG_VERSION` in `actions/setup-aisignoff/action.yml` of `industrial-math/.github`). Nothing
       to raise.
 - [ ] IMGAgent runs the release with the `setup` commands (`@IMGAgent help` lists `setup reuse|aisignoff|citation|docs`).
       Try `@IMGAgent setup aisignoff` and `setup docs` in a test repository: the form, **Done**, the pull request.
@@ -142,7 +142,7 @@ Short on time: skip step F's "break it on purpose", step G (REUSE), the optional
 
 | Symptom | Cause and fix |
 |---|---|
-| No "By Industrial Mathematics Group" section under *Actions* | The repository isn't in the organisation, or the `.github` repository's templates aren't visible. Copy the workflow from `industrial-mathematics-group/.github/workflow-templates/` by hand (replace `$default-branch` with `main`) |
+| No "By Industrial Mathematics Group" section under *Actions* | The repository isn't in the organisation, or the `.github` repository's templates aren't visible. Copy the workflow from `industrial-math/.github/workflow-templates/` by hand (replace `$default-branch` with `main`) |
 | IMGAgent's form doesn't come | IMGAgent isn't installed on the repository, or the command is in a code box. `@IMGAgent help` tests it |
 | IMGAgent unticked **Done** | The problem is at the top of the form: usually two ticked boxes in a *tick one* group, or a value without backticks after editing. Fix it, tick **Done** again |
 | "already has a `SIGNOFF.toml`" (or another file) | The file exists, e.g. in an own repository: skip the step, or change it with `@IMGAgent update SIGNOFF.toml` |

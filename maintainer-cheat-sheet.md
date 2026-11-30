@@ -1,8 +1,8 @@
 # Maintainer cheat sheet: preparing a repository for AI signoff
 
-For repositories in **industrial-mathematics-group**, as of aisignoff **0.24.0** and the organisation's
+For repositories in **industrial-math**, as of aisignoff **0.24.0** and the organisation's
 `.github` repository (26 November 2026). Reference setups: **aisignoff-playground** (Python, Zensical) and
-**HyperCloudCore.jl** (Julia, Documenter). Full text: `SETUP.md` in `industrial-mathematics-group/.github`.
+**HyperCloudCore.jl** (Julia, Documenter). Full text: `SETUP.md` in `industrial-math/.github`.
 
 ## 0. Organisation, once (admins)
 
@@ -143,23 +143,23 @@ both write to the `badges` branch, which the first run on `main` creates (*Run w
 now). The PR badges say "no declarations yet" until a declared PR is merged.
 
 ```markdown
-[![AI policy](https://img.shields.io/badge/AI_policy-declared-9558B2.svg)](https://github.com/industrial-mathematics-group/.github/blob/main/.github/CONTRIBUTING.md#ai-assisted-contributions)
-[![AI generation (files)](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/industrial-mathematics-group/<repo>/badges/aisignoff-generation.json)](<link>)
-[![Human review (files)](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/industrial-mathematics-group/<repo>/badges/aisignoff-human-review.json)](<link>)
-[![AI review (files)](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/industrial-mathematics-group/<repo>/badges/aisignoff-ai-review.json)](<link>)
-[![AI review findings (files)](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/industrial-mathematics-group/<repo>/badges/aisignoff-findings.json)](<link>)
+[![AI policy](https://img.shields.io/badge/AI_policy-declared-9558B2.svg)](https://github.com/industrial-math/.github/blob/main/.github/CONTRIBUTING.md#ai-assisted-contributions)
+[![AI generation (files)](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/industrial-math/<repo>/badges/aisignoff-generation.json)](<link>)
+[![Human review (files)](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/industrial-math/<repo>/badges/aisignoff-human-review.json)](<link>)
+[![AI review (files)](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/industrial-math/<repo>/badges/aisignoff-ai-review.json)](<link>)
+[![AI review findings (files)](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/industrial-math/<repo>/badges/aisignoff-findings.json)](<link>)
 ```
 
 PR badges: the same with `ai-generation.json`, `ai-human-review.json`, `ai-review.json`. Link the file badges to
-the published report (Zensical: `https://industrial-mathematics-group.github.io/<repo>/signoff/`; Julia:
-`https://industrial-mathematics-group.github.io/<repo>/dev/aisignoff/`) or to the File-signoff workflow page.
+the published report (Zensical: `https://industrial-math.github.io/<repo>/signoff/`; Julia:
+`https://industrial-math.github.io/<repo>/dev/aisignoff/`) or to the File-signoff workflow page.
 
 ## 6. Documentation
 
 **Zensical (Python and other repositories).** *Settings → Pages → Source:* **GitHub Actions**; then
 `@IMGAgent setup docs` (a form: site name, description, address; a PR with `zensical.toml` and `docs/index.md`,
 no AI) or `@IMGAgent make docs` (Claude writes `docs/` from the code, G3); then add `zensical-docs.yml` as a PR.
-`site_url` is `https://industrial-mathematics-group.github.io/<repo>/`. With a `SIGNOFF.toml`, the build adds the
+`site_url` is `https://industrial-math.github.io/<repo>/`. With a `SIGNOFF.toml`, the build adds the
 aisignoff report at `<site>/signoff/`, on every push to `main`; PRs mark their changed lines in it and upload the
 built site as the artifact `site`. Later: `@IMGAgent update docs with src`, `@IMGAgent ask docs`.
 
@@ -167,7 +167,7 @@ built site as the artifact `site`. Later: `@IMGAgent update docs with src`, `@IM
 
 1. In the docs job of `CI.yml`: `fetch-depth: 0` on checkout, then before `make.jl`
    ```yaml
-   - uses: industrial-mathematics-group/.github/actions/setup-aisignoff@main   # the org's version
+   - uses: industrial-math/.github/actions/setup-aisignoff@main   # the org's version
      with:
        cache: restore
    - name: AI signoff report
@@ -252,7 +252,7 @@ people with write access are answered; commands in code blocks or quotes are ign
 The org's version is set in one place: `ORG_VERSION` in `actions/setup-aisignoff/action.yml` of `.github`
 (**0.24.0** since 26 November 2026). Every reusable workflow installs aisignoff through that action, and so does
 the Julia docs step above, so raising it updates every repository at once: read the changelog for **Breaking**
-first ([Upgrading](https://industrial-mathematics-group.github.io/aisignoff/migrating/)). A repository can pin
+first ([Upgrading](https://industrial-math.github.io/aisignoff/migrating/)). A repository can pin
 another release with `aisignoff-version`. Keep the playground's own example workflows on the same release.
 (aisignoff went back to 0.x: 0.15.0 follows 1.0.0rc10.)
 

@@ -79,7 +79,7 @@ different from 7.1, and ends in exactly the same place.
 
 | Part | What it does |
 |---|---|
-| **Agent sandboxes** ([agent-sandbox](https://github.com/industrial-mathematics-group/agent-sandbox)) | Coding agents (Claude Code, Codex) run in locked-down containers. They may work without asking permission for every step, because they can't reach anything else: no access to the host, and network only to an allowlist of sites through a gateway |
+| **Agent sandboxes** ([agent-sandbox](https://github.com/industrial-math/agent-sandbox)) | Coding agents (Claude Code, Codex) run in locked-down containers. They may work without asking permission for every step, because they can't reach anything else: no access to the host, and network only to an allowlist of sites through a gateway |
 | **GitHub as an App** | The agent pushes and opens pull requests as its own GitHub App, like IMGAgent: a bot identity with short-lived tokens, never someone's personal login. Its pull requests are recognisable as the bot's |
 | **The university cluster** | The agent can submit jobs to the Slurm cluster through a gateway: only with capped resources, only its own jobs, each on a frozen snapshot of the code. It never gets a shell on the cluster |
 | **Notifications** | The phone buzzes when the agent needs a decision or has finished |

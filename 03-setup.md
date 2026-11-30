@@ -144,10 +144,10 @@ Add the badges to your README, as a real pull request.
    with the name of your repository:
 
    ```markdown
-   [![AI generation](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/industrial-mathematics-group/workshop-jane-doe/badges/aisignoff-generation.json)](https://github.com/industrial-mathematics-group/workshop-jane-doe/actions/workflows/file-signoff.yml)
-   [![Human review](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/industrial-mathematics-group/workshop-jane-doe/badges/aisignoff-human-review.json)](https://github.com/industrial-mathematics-group/workshop-jane-doe/actions/workflows/file-signoff.yml)
-   [![AI review](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/industrial-mathematics-group/workshop-jane-doe/badges/aisignoff-ai-review.json)](https://github.com/industrial-mathematics-group/workshop-jane-doe/actions/workflows/file-signoff.yml)
-   [![AI review findings](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/industrial-mathematics-group/workshop-jane-doe/badges/aisignoff-findings.json)](https://github.com/industrial-mathematics-group/workshop-jane-doe/actions/workflows/file-signoff.yml)
+   [![AI generation](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/industrial-math/workshop-jane-doe/badges/aisignoff-generation.json)](https://github.com/industrial-math/workshop-jane-doe/actions/workflows/file-signoff.yml)
+   [![Human review](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/industrial-math/workshop-jane-doe/badges/aisignoff-human-review.json)](https://github.com/industrial-math/workshop-jane-doe/actions/workflows/file-signoff.yml)
+   [![AI review](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/industrial-math/workshop-jane-doe/badges/aisignoff-ai-review.json)](https://github.com/industrial-math/workshop-jane-doe/actions/workflows/file-signoff.yml)
+   [![AI review findings](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/industrial-math/workshop-jane-doe/badges/aisignoff-findings.json)](https://github.com/industrial-math/workshop-jane-doe/actions/workflows/file-signoff.yml)
    ```
 
 2. **Commit changes… → Create a new branch for this commit and start a pull request → Propose changes →
