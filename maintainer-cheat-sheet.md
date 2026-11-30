@@ -151,15 +151,15 @@ now). The PR badges say "no declarations yet" until a declared PR is merged.
 ```
 
 PR badges: the same with `ai-generation.json`, `ai-human-review.json`, `ai-review.json`. Link the file badges to
-the published report (Zensical: `https://industrial-math.github.io/<repo>/signoff/`; Julia:
-`https://industrial-math.github.io/<repo>/dev/aisignoff/`) or to the File-signoff workflow page.
+the published report (Zensical: `https://www.industrial-mathematics.org/<repo>/signoff/`; Julia:
+`https://www.industrial-mathematics.org/<repo>/dev/aisignoff/`) or to the File-signoff workflow page.
 
 ## 6. Documentation
 
 **Zensical (Python and other repositories).** *Settings → Pages → Source:* **GitHub Actions**; then
 `@IMGAgent setup docs` (a form: site name, description, address; a PR with `zensical.toml` and `docs/index.md`,
 no AI) or `@IMGAgent make docs` (Claude writes `docs/` from the code, G3); then add `zensical-docs.yml` as a PR.
-`site_url` is `https://industrial-math.github.io/<repo>/`. With a `SIGNOFF.toml`, the build adds the
+`site_url` is `https://www.industrial-mathematics.org/<repo>/`. With a `SIGNOFF.toml`, the build adds the
 aisignoff report at `<site>/signoff/`, on every push to `main`; PRs mark their changed lines in it and upload the
 built site as the artifact `site`. Later: `@IMGAgent update docs with src`, `@IMGAgent ask docs`.
 
@@ -252,7 +252,7 @@ people with write access are answered; commands in code blocks or quotes are ign
 The org's version is set in one place: `ORG_VERSION` in `actions/setup-aisignoff/action.yml` of `.github`
 (**0.24.0** since 26 November 2026). Every reusable workflow installs aisignoff through that action, and so does
 the Julia docs step above, so raising it updates every repository at once: read the changelog for **Breaking**
-first ([Upgrading](https://industrial-math.github.io/aisignoff/migrating/)). A repository can pin
+first ([Upgrading](https://www.industrial-mathematics.org/aisignoff/migrating/)). A repository can pin
 another release with `aisignoff-version`. Keep the playground's own example workflows on the same release.
 (aisignoff went back to 0.x: 0.15.0 follows 1.0.0rc10.)
 
