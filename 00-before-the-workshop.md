@@ -8,7 +8,7 @@ Please do this before Friday, 27 November. It takes five minutes. If something d
 
 - No account yet? Sign up at <https://github.com/signup>.
 - Send your GitHub user name to Pascal. You'll get an invitation to the organisation
-  **industrial-mathematics-group** by e-mail: **accept it** (it expires after 7 days).
+  **industrial-math** by e-mail: **accept it** (it expires after 7 days).
 
 ## Choose One:
 ### 2a. Select your own repository to set up
@@ -27,8 +27,8 @@ Good to know about your own repository:
 
 ### 2b. Create your workshop repository
 
-1. Go to <https://github.com/organizations/industrial-mathematics-group/repositories/new>
-   (or **+** at the top right → **New repository**, and choose **industrial-mathematics-group** as the owner).
+1. Go to <https://github.com/organizations/industrial-math/repositories/new>
+   (or **+** at the top right → **New repository**, and choose **industrial-math** as the owner).
 2. **Repository name:** `workshop-` and your name, e.g. `workshop-jane-doe`.
 3. **Public.** (GitHub Pages and Zenodo need a public repository.)
 4. Leave everything else as it is: no README, no `.gitignore`, no licence, no template.

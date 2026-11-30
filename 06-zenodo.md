@@ -19,7 +19,7 @@ test DOIs. Real Zenodo records can't be deleted, so practise here.
 ## Step 1 · Connect Zenodo to your repository (5 min)
 
 1. <https://sandbox.zenodo.org> → **Log in → Log in with GitHub.** On GitHub's page, if it lists
-   **industrial-mathematics-group** under *Organization access*, click **Grant** (or **Request**) next to it.
+   **industrial-math** under *Organization access*, click **Grant** (or **Request**) next to it.
 2. On Zenodo: your account menu (top right) → **GitHub**.
 3. **Sync now**, find `workshop-…` in the list and switch it **On**.
 
@@ -70,7 +70,7 @@ A few minutes later Zenodo has archived it: Zenodo → account menu → **GitHub
 ## Step 4 · The badge (optional, 3 min)
 
 On the Zenodo record, click the **DOI badge**, copy the **Markdown** and paste it at the top of your README in a
-pull request. [aisignoff's README](https://github.com/industrial-mathematics-group/aisignoff) has a real one.
+pull request. [aisignoff's README](https://github.com/industrial-math/aisignoff) has a real one.
 
 ## Where AI signoff comes in
 

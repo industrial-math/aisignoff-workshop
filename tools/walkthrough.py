@@ -5,7 +5,7 @@ is the title and description, and main is linted like File-signoff does it.
 
 Usage (from the repository root, with the aisignoff release under test installed):
 
-    curl -sO https://raw.githubusercontent.com/industrial-mathematics-group/.github/main/.github/PULL_REQUEST_TEMPLATE.md
+    curl -sO https://raw.githubusercontent.com/industrial-math/.github/main/.github/PULL_REQUEST_TEMPLATE.md
     python tools/walkthrough.py /tmp/walkthrough sample-project PULL_REQUEST_TEMPLATE.md templates/signoff-release.yml
 
 It prints one line per check (OK or BAD, with the labels PR-signoff would set), the folder tree at the end,
